@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0F2942;
+  --color-navy-dark: #0A1D2F;
+  --color-teal: #0D9488;
+  --color-teal-dark: #0B7F75;
+  --color-teal-light: #E6F5F3;
+  --color-slate-bg: #F4F7F9;
+  --color-ink: #172B3A;
+  --color-muted: #64748B;
+  --color-line: #E2E8F0;
+  --color-white: #FFFFFF;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-heading: 'Manrope', ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color: #172B3A;
+  background: #FFFFFF;
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+  background: #FFFFFF;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@layer base {
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  button {
+    font: inherit;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    color: #0F2942;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+::selection {
+  background: #E6F5F3;
+  color: #0F2942;
+}
+
+:focus-visible {
+  outline: 2px solid #0D9488;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
