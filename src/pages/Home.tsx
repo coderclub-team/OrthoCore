@@ -32,7 +32,7 @@ export default function Home() {
 
       {/* Hero */}
       <section className="relative overflow-hidden bg-slate-bg">
-        <div className="absolute inset-0 bg-[linear-gradient(135deg,#F3F7FD_0%,#EDF3FE_50%,#FFFFFF_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(135deg,var(--color-background-soft)_0%,var(--color-surface)_50%,var(--color-background)_100%)]" />
         <div className="absolute right-0 top-0 hidden h-full w-1/3 bg-navy/[0.03] lg:block" style={{ clipPath: 'polygon(18% 0,100% 0,100% 100%,0% 100%)' }} />
         <Container className="relative py-16 sm:py-20 lg:py-28">
           <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-10">

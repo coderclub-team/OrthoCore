@@ -8,8 +8,8 @@ type Size = 'md' | 'lg'
 const base =
   'inline-flex items-center justify-center gap-2 rounded-md font-semibold transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2 disabled:opacity-60 disabled:pointer-events-none'
 const variants: Record<Variant, string> = {
-  primary: 'bg-navy text-white hover:bg-navy-dark shadow-sm hover:shadow-md',
-  secondary: 'bg-teal text-white hover:bg-teal-dark shadow-sm hover:shadow-md',
+  primary: 'bg-teal text-white hover:bg-teal-dark shadow-sm hover:shadow-md',
+  secondary: 'bg-navy text-white hover:bg-navy-dark shadow-sm hover:shadow-md',
   outline: 'border border-navy/20 text-navy bg-transparent hover:bg-navy hover:text-white',
   ghost: 'text-navy hover:bg-slate-bg',
   white: 'bg-white text-navy hover:bg-teal-light shadow-sm',
