@@ -2,22 +2,22 @@
 @import "tailwindcss";
 
 @theme {
-  --color-navy: #0F2942;
-  --color-navy-dark: #0A1D2F;
-  --color-teal: #0D9488;
-  --color-teal-dark: #0B7F75;
-  --color-teal-light: #E6F5F3;
-  --color-slate-bg: #F4F7F9;
-  --color-ink: #172B3A;
-  --color-muted: #64748B;
-  --color-line: #E2E8F0;
+  --color-navy: #102A43;
+  --color-navy-dark: #091F33;
+  --color-teal: #167D79;
+  --color-teal-dark: #106662;
+  --color-teal-light: #EDF7F5;
+  --color-slate-bg: #F5F7F8;
+  --color-ink: #183142;
+  --color-muted: #667987;
+  --color-line: #DEE7EB;
   --color-white: #FFFFFF;
   --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-heading: 'Manrope', ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
 :root {
-  color: #172B3A;
+  color: #183142;
   background: #FFFFFF;
   font-family: var(--font-sans);
   line-height: 1.6;
@@ -64,7 +64,7 @@ body {
   h5,
   h6 {
     font-family: var(--font-heading);
-    color: #0F2942;
+    color: #102A43;
     letter-spacing: -0.02em;
     line-height: 1.15;
   }
@@ -75,12 +75,12 @@ body {
 }
 
 ::selection {
-  background: #E6F5F3;
-  color: #0F2942;
+  background: #EDF7F5;
+  color: #102A43;
 }
 
 :focus-visible {
-  outline: 2px solid #0D9488;
+  outline: 2px solid #167D79;
   outline-offset: 2px;
 }
 
