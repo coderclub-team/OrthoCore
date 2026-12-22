@@ -31,7 +31,7 @@ export default function ProductDetails() {
 
   return (
     <>
-      <SEO title={product.name} description={`${product.name} — ${product.category} supplied by OrthoCore in Salem, Tamil Nadu. Enquire for details and availability.`} path={`/products/${product.slug}`} image={product.image} type="product" />
+      <SEO title={product.name} description={`${product.name} — ${product.category} supplied by AmmayapparSurgicare in Salem, Tamil Nadu. Enquire for details and availability.`} path={`/products/${product.slug}`} image={product.image} type="product" />
 
       <section className="bg-slate-bg border-b border-line">
         <Container className="py-10 lg:py-14">
@@ -62,7 +62,7 @@ export default function ProductDetails() {
                   {[
                     'Category: ' + product.category,
                     'Availability and specifications: Available on request',
-                    'Supplied by OrthoCore, Salem, Tamil Nadu',
+                    'Supplied by AmmayapparSurgicare, Salem, Tamil Nadu',
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-3 text-sm text-ink">
                       <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-teal" aria-hidden="true" />

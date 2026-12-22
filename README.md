@@ -1,6 +1,6 @@
-# OrthoCore Website
+# AmmayapparSurgicare Website
 
-Production-ready multi-page corporate website for **OrthoCore** (orthopedic implants & surgical instruments supplier, Salem, Tamil Nadu).
+Production-ready multi-page corporate website for **AmmayapparSurgicare** (orthopedic implants & surgical instruments supplier, Salem, Tamil Nadu).
 
 ## Stack
 - React 19 + TypeScript + Vite

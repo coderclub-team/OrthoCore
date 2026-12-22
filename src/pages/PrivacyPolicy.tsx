@@ -6,7 +6,7 @@ import { siteConfig } from '@/config/site'
 export default function PrivacyPolicy() {
   return (
     <>
-      <SEO title="Privacy Policy" description="Privacy policy for OrthoCore website enquiries and contact information." path="/privacy-policy" />
+      <SEO title="Privacy Policy" description="Privacy policy for AmmayapparSurgicare website enquiries and contact information." path="/privacy-policy" />
       <section className="bg-slate-bg border-b border-line">
         <Container className="py-14 lg:py-20">
           <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Privacy Policy' }]} className="mb-6" />

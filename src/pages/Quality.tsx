@@ -17,7 +17,7 @@ const pillars = [
 export default function Quality() {
   return (
     <>
-      <SEO title="Quality & Commitment" description="OrthoCore's commitment to product quality, reliable supply, and professional support for orthopedic healthcare professionals in Salem, Tamil Nadu." path="/quality" />
+      <SEO title="Quality & Commitment" description="AmmayapparSurgicare's commitment to product quality, reliable supply, and professional support for orthopedic healthcare professionals in Salem, Tamil Nadu." path="/quality" />
 
       <section className="bg-slate-bg border-b border-line">
         <Container className="py-14 lg:py-20">
@@ -26,7 +26,7 @@ export default function Quality() {
             <p className="text-sm font-semibold uppercase tracking-[0.18em] text-teal">Quality & Commitment</p>
             <h1 className="mt-4 font-heading text-4xl font-extrabold tracking-tight text-navy sm:text-5xl">Committed to quality. Dedicated to trust.</h1>
             <p className="mt-6 text-lg leading-8 text-muted">
-              At OrthoCore, quality and reliability are at the core of how we do business. We support orthopedic healthcare professionals with products and service they can depend on.
+              At AmmayapparSurgicare, quality and reliability are at the core of how we do business. We support orthopedic healthcare professionals with products and service they can depend on.
             </p>
           </div>
         </Container>
