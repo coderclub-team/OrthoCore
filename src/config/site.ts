@@ -8,14 +8,14 @@ export const siteConfig = {
   experience: '15+ Years',
   experienceLabel: 'Years of Industry Experience',
   // TODO: Replace with verified business contact details before launch.
-  phone: '+91XXXXXXXXXX',
-  phoneDisplay: '+91 XXXXX XXXXX',
-  whatsapp: '91XXXXXXXXXX',
-  email: 'contact@orthocore.in',
-  address: 'AmmayapparSurgicare, Salem, Tamil Nadu, India (Full address to be confirmed)',
+  phone: '+919790671108',
+  phoneDisplay: '+91 97906 71108',
+  whatsapp: '919790671108',
+  email: 'contact@ammayapparsurgicare.com',
+  address: 'AmmayapparSurgicare, Salem, Tamil Nadu, India',
   googleMapsDestination: 'AmmayapparSurgicare, Salem, Tamil Nadu, India',
   workingHours: 'To be confirmed',
-  url: 'https://orthocore.in',
+  url: 'https://ammayapparsurgicare.com',
   ogImage: 'https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?auto=format&fit=crop&w=1200&h=630&q=80',
 } as const
 
