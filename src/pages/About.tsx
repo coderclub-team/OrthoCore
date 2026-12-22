@@ -66,7 +66,7 @@ export default function About() {
             </ScrollReveal>
             <ScrollReveal delay={0.1}>
               <div className="h-full rounded-2xl border border-line bg-navy p-8 lg:p-10 shadow-sm">
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white/10 text-[#7DD3CE]"><Target className="h-6 w-6" aria-hidden="true" /></div>
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white/10 text-accent"><Target className="h-6 w-6" aria-hidden="true" /></div>
                 <h2 className="mt-6 font-heading text-2xl font-bold text-white">Our Commitment</h2>
                 <p className="mt-4 text-base leading-8 text-slate-300">We are committed to supporting orthopedic healthcare professionals with dependable implants and instruments, responsive service, and a business relationship grounded in professionalism and integrity.</p>
               </div>
