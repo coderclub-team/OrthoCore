@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://orthocore.in/sitemap.xml
+Sitemap: https://ammayapparsurgicare.com/sitemap.xml
