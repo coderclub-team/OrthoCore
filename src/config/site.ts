@@ -15,7 +15,7 @@ export const siteConfig = {
   address: 'AmmayapparSurgicare, Salem, Tamil Nadu, India (Full address to be confirmed)',
   googleMapsDestination: 'AmmayapparSurgicare, Salem, Tamil Nadu, India',
   workingHours: 'To be confirmed',
-  url: 'https://orthocore.in',
+  url: 'https://ammayapparsurgicare.com',
   ogImage: 'https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?auto=format&fit=crop&w=1200&h=630&q=80',
 } as const
 
