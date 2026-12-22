@@ -13,7 +13,7 @@ export function SectionHeading({ eyebrow, title, description, align = 'left', li
   return (
     <div className={cn('max-w-3xl', align === 'center' && 'mx-auto text-center', className)}>
       {eyebrow && (
-        <p className={cn('mb-3 text-sm font-semibold uppercase tracking-[0.18em]', light ? 'text-[#7DD3CE]' : 'text-teal')}>
+        <p className={cn('mb-3 text-sm font-semibold uppercase tracking-[0.18em]', light ? 'text-accent' : 'text-teal')}>
           {eyebrow}
         </p>
       )}

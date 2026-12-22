@@ -32,13 +32,13 @@ export default function Home() {
 
       {/* Hero */}
       <section className="relative overflow-hidden bg-slate-bg">
-        <div className="absolute inset-0 bg-[linear-gradient(135deg,#F4F7F9_0%,#EDF4F7_45%,#E6F5F3_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(135deg,#F3F7FD_0%,#EDF3FE_50%,#FFFFFF_100%)]" />
         <div className="absolute right-0 top-0 hidden h-full w-1/3 bg-navy/[0.03] lg:block" style={{ clipPath: 'polygon(18% 0,100% 0,100% 100%,0% 100%)' }} />
         <Container className="relative py-16 sm:py-20 lg:py-28">
           <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-10">
             <div className="max-w-2xl">
               <p className="inline-flex items-center gap-2 rounded-full border border-teal/20 bg-white/80 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-teal shadow-sm">
-                <span className="h-1.5 w-1.5 rounded-full bg-teal" aria-hidden="true" />
+                <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
                 Trusted Orthopedic Supplier in Salem
               </p>
               <h1 className="mt-6 font-heading text-4xl font-extrabold tracking-tight text-navy sm:text-5xl lg:text-6xl">
@@ -272,7 +272,7 @@ export default function Home() {
         <Container className="relative">
           <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
             <div className="max-w-2xl">
-              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#7DD3CE]">Let's Connect</p>
+              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-accent">Let's Connect</p>
               <h2 className="mt-4 font-heading text-3xl font-bold tracking-tight text-white sm:text-4xl">
                 Looking for Reliable Orthopedic Surgical Solutions?
               </h2>

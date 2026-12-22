@@ -35,7 +35,7 @@ export function Header() {
   }, [open])
 
   return (
-    <header className={cn('sticky top-0 z-50 transition-all duration-300', scrolled ? 'bg-white/96 shadow-[0_1px_0_#E2E8F0,0_8px_24px_-12px_rgba(15,41,66,0.12)] backdrop-blur' : 'bg-white/90 backdrop-blur-sm')}>
+    <header className={cn('sticky top-0 z-50 transition-all duration-300', scrolled ? 'bg-white/96 shadow-[0_1px_0_#E5E7EB,0_8px_24px_-12px_rgba(2,31,89,0.12)] backdrop-blur' : 'bg-white/90 backdrop-blur-sm')}>
       <Container>
         <div className="flex h-20 items-center justify-between gap-4">
           <Logo />

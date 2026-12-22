@@ -29,10 +29,10 @@ export function Footer() {
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href={getWhatsAppLink()} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-md border border-white/15 px-4 py-2.5 text-sm font-medium text-white hover:bg-white/10 transition-colors">
-                WhatsApp <ArrowUpRight className="h-4 w-4 text-[#7DD3CE]" aria-hidden="true" />
+                WhatsApp <ArrowUpRight className="h-4 w-4 text-accent" aria-hidden="true" />
               </a>
               <a href={getDirectionsLink()} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-md border border-white/15 px-4 py-2.5 text-sm font-medium text-white hover:bg-white/10 transition-colors">
-                Get Directions <ArrowUpRight className="h-4 w-4 text-[#7DD3CE]" aria-hidden="true" />
+                Get Directions <ArrowUpRight className="h-4 w-4 text-accent" aria-hidden="true" />
               </a>
             </div>
           </div>
@@ -64,19 +64,19 @@ export function Footer() {
             <ul className="mt-5 space-y-4">
               <li>
                 <a href={getPhoneLink()} className="group flex items-start gap-3 text-sm text-slate-300 hover:text-white transition-colors">
-                  <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#7DD3CE]" aria-hidden="true" />
+                  <Phone className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
                   <span>{siteConfig.phoneDisplay}<span className="block text-xs text-slate-400 group-hover:text-slate-300">Call us directly</span></span>
                 </a>
               </li>
               <li>
                 <a href={getEmailLink()} className="group flex items-start gap-3 text-sm text-slate-300 hover:text-white transition-colors">
-                  <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#7DD3CE]" aria-hidden="true" />
+                  <Mail className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
                   <span className="break-all">{siteConfig.email}</span>
                 </a>
               </li>
               <li>
                 <a href={getDirectionsLink()} target="_blank" rel="noopener noreferrer" className="group flex items-start gap-3 text-sm text-slate-300 hover:text-white transition-colors">
-                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#7DD3CE]" aria-hidden="true" />
+                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
                   <span>{siteConfig.address}</span>
                 </a>
               </li>

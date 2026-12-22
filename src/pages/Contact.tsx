@@ -185,23 +185,23 @@ export default function Contact() {
                   <p className="mt-2 text-sm leading-6 text-slate-300">Reach us directly for quick assistance.</p>
                   <div className="mt-6 space-y-5">
                     <a href={getPhoneLink()} className="flex items-start gap-4 group">
-                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-[#7DD3CE]"><Phone className="h-5 w-5" aria-hidden="true" /></span>
-                      <span><span className="block text-sm font-medium text-white group-hover:text-[#A7E8E3] transition-colors">{siteConfig.phoneDisplay}</span><span className="text-xs text-slate-400">Phone</span></span>
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-accent"><Phone className="h-5 w-5" aria-hidden="true" /></span>
+                      <span><span className="block text-sm font-medium text-white group-hover:text-white transition-colors">{siteConfig.phoneDisplay}</span><span className="text-xs text-slate-400">Phone</span></span>
                     </a>
                     <a href={getWhatsAppLink()} target="_blank" rel="noopener noreferrer" className="flex items-start gap-4 group">
-                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-[#7DD3CE]"><MessageCircle className="h-5 w-5" aria-hidden="true" /></span>
-                      <span><span className="block text-sm font-medium text-white group-hover:text-[#A7E8E3] transition-colors">WhatsApp Us</span><span className="text-xs text-slate-400">Quick chat</span></span>
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-accent"><MessageCircle className="h-5 w-5" aria-hidden="true" /></span>
+                      <span><span className="block text-sm font-medium text-white group-hover:text-white transition-colors">WhatsApp Us</span><span className="text-xs text-slate-400">Quick chat</span></span>
                     </a>
                     <a href={getEmailLink()} className="flex items-start gap-4 group">
-                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-[#7DD3CE]"><Mail className="h-5 w-5" aria-hidden="true" /></span>
-                      <span><span className="block text-sm font-medium text-white break-all group-hover:text-[#A7E8E3] transition-colors">{siteConfig.email}</span><span className="text-xs text-slate-400">Email</span></span>
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-accent"><Mail className="h-5 w-5" aria-hidden="true" /></span>
+                      <span><span className="block text-sm font-medium text-white break-all group-hover:text-white transition-colors">{siteConfig.email}</span><span className="text-xs text-slate-400">Email</span></span>
                     </a>
                     <a href={getDirectionsLink()} target="_blank" rel="noopener noreferrer" className="flex items-start gap-4 group">
-                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-[#7DD3CE]"><MapPin className="h-5 w-5" aria-hidden="true" /></span>
-                      <span><span className="block text-sm font-medium text-white group-hover:text-[#A7E8E3] transition-colors">{siteConfig.address}</span><span className="text-xs text-slate-400">Office location</span></span>
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-accent"><MapPin className="h-5 w-5" aria-hidden="true" /></span>
+                      <span><span className="block text-sm font-medium text-white group-hover:text-white transition-colors">{siteConfig.address}</span><span className="text-xs text-slate-400">Office location</span></span>
                     </a>
                     <div className="flex items-start gap-4">
-                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-[#7DD3CE]"><Clock className="h-5 w-5" aria-hidden="true" /></span>
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-accent"><Clock className="h-5 w-5" aria-hidden="true" /></span>
                       <span><span className="block text-sm font-medium text-white">{siteConfig.workingHours}</span><span className="text-xs text-slate-400">Business hours</span></span>
                     </div>
                   </div>
