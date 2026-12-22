@@ -26,7 +26,7 @@ export default function Home() {
     <>
       <SEO
         title="Orthopedic Implants & Surgical Instruments Supplier in Salem"
-        description="OrthoCore supplies orthopedic implants and surgical instruments to hospitals and surgeons in Salem, Tamil Nadu. 15+ years of industry experience. Enquire today."
+        description="AmmayapparSurgicare supplies orthopedic implants and surgical instruments to hospitals and surgeons in Salem, Tamil Nadu. 15+ years of industry experience. Enquire today."
         path="/"
       />
 
@@ -86,7 +86,7 @@ export default function Home() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-navy/45 via-navy/0 to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 rounded-xl border border-white/20 bg-white/95 p-5 backdrop-blur sm:max-w-xs">
-                  <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal">OrthoCore</p>
+                  <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal">AmmayapparSurgicare</p>
                   <p className="mt-2 font-heading text-lg font-bold text-navy">Dependable products. Professional support.</p>
                 </div>
               </div>
@@ -169,9 +169,9 @@ export default function Home() {
         <Container>
           <ScrollReveal>
             <SectionHeading
-              eyebrow="Why Choose OrthoCore"
+              eyebrow="Why Choose AmmayapparSurgicare"
               title="A dependable partner for orthopedic product supply."
-              description="Built on experience and professional service, OrthoCore supports healthcare providers with products they can trust."
+              description="Built on experience and professional service, AmmayapparSurgicare supports healthcare providers with products they can trust."
               align="center"
               className="mx-auto"
             />
@@ -215,7 +215,7 @@ export default function Home() {
               </ScrollReveal>
             ))}
           </div>
-          <p className="mt-6 text-xs text-muted">* Sample catalog listings shown. Product availability and specifications to be confirmed with the OrthoCore team.</p>
+          <p className="mt-6 text-xs text-muted">* Sample catalog listings shown. Product availability and specifications to be confirmed with the AmmayapparSurgicare team.</p>
         </Container>
       </section>
 
@@ -240,9 +240,9 @@ export default function Home() {
             </ScrollReveal>
             <ScrollReveal delay={0.1}>
               <SectionHeading
-                eyebrow="About OrthoCore"
+                eyebrow="About AmmayapparSurgicare"
                 title="Experience built on trust. Driven by precision."
-                description="OrthoCore is an orthopedic implants and surgical instruments supplier based in Salem, Tamil Nadu. For more than 15 years, we have supported surgeons, hospitals, and healthcare providers with dependable products and responsive professional service."
+                description="AmmayapparSurgicare is an orthopedic implants and surgical instruments supplier based in Salem, Tamil Nadu. For more than 15 years, we have supported surgeons, hospitals, and healthcare providers with dependable products and responsive professional service."
               />
               <div className="mt-8 space-y-4">
                 {[
@@ -340,7 +340,7 @@ export default function Home() {
             <ScrollReveal delay={0.1} className="min-h-[320px]">
               <div className="h-full min-h-[320px] overflow-hidden rounded-2xl border border-line bg-white shadow-sm">
                 <iframe
-                  title="OrthoCore location in Salem, Tamil Nadu"
+                  title="AmmayapparSurgicare location in Salem, Tamil Nadu"
                   src={`https://www.google.com/maps?q=${encodeURIComponent(siteConfig.googleMapsDestination)}&output=embed`}
                   className="h-full min-h-[320px] w-full lg:min-h-full"
                   loading="lazy"

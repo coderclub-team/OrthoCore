@@ -1,7 +1,7 @@
 import { siteConfig } from './site'
 
 export const whatsappGeneralMessage =
-  'Hello OrthoCore, I would like to know more about your orthopedic products.'
+  'Hello AmmayapparSurgicare, I would like to know more about your orthopedic products.'
 
 export function getWhatsAppLink(message: string = whatsappGeneralMessage): string {
   const text = encodeURIComponent(message)
@@ -9,7 +9,7 @@ export function getWhatsAppLink(message: string = whatsappGeneralMessage): strin
 }
 
 export function getProductEnquiryMessage(productName: string): string {
-  return `Hello OrthoCore Team, I am interested in ${productName}. Please share more information.`
+  return `Hello AmmayapparSurgicare Team, I am interested in ${productName}. Please share more information.`
 }
 
 export function getProductWhatsAppLink(productName: string): string {

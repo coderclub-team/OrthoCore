@@ -5,6 +5,7 @@ import { ScrollReveal } from '@/components/common/ScrollReveal'
 import { Button } from '@/components/common/Button'
 import { SEO } from '@/components/common/SEO'
 import { Breadcrumbs } from '@/components/common/Breadcrumbs'
+import { TestimonialsSection } from '@/components/about/TestimonialsSection'
 import { siteConfig } from '@/config/site'
 import { getDirectionsLink } from '@/config/contact'
 
@@ -18,16 +19,16 @@ const values = [
 export default function About() {
   return (
     <>
-      <SEO title="About Us" description="Learn about OrthoCore, an orthopedic implants and surgical instruments supplier in Salem, Tamil Nadu with over 15 years of industry experience." path="/about" />
+      <SEO title="About Us" description="Learn about AmmayapparSurgicare, an orthopedic implants and surgical instruments supplier in Salem, Tamil Nadu with over 15 years of industry experience." path="/about" />
 
       <section className="bg-slate-bg border-b border-line">
         <Container className="py-14 lg:py-20">
           <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'About Us' }]} className="mb-6" />
           <div className="max-w-3xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.18em] text-teal">About OrthoCore</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.18em] text-teal">About AmmayapparSurgicare</p>
             <h1 className="mt-4 font-heading text-4xl font-extrabold tracking-tight text-navy sm:text-5xl">Experience built on trust. Driven by precision.</h1>
             <p className="mt-6 text-lg leading-8 text-muted">
-              OrthoCore is a Salem-based supplier of orthopedic implants and surgical instruments, supporting healthcare professionals with dependable products and professional service for more than 15 years.
+              AmmayapparSurgicare is a Salem-based supplier of orthopedic implants and surgical instruments, supporting healthcare professionals with dependable products and professional service for more than 15 years.
             </p>
           </div>
         </Container>
@@ -38,13 +39,13 @@ export default function About() {
           <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
             <ScrollReveal>
               <div className="overflow-hidden rounded-2xl border border-line shadow-lg">
-                <img src="https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?auto=format&fit=crop&w=1200&q=80" alt="Precision orthopedic surgical instruments representing OrthoCore's product focus" loading="lazy" className="h-[380px] w-full object-cover sm:h-[480px]" />
+                <img src="https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?auto=format&fit=crop&w=1200&q=80" alt="Precision orthopedic surgical instruments representing AmmayapparSurgicare's product focus" loading="lazy" className="h-[380px] w-full object-cover sm:h-[480px]" />
               </div>
             </ScrollReveal>
             <ScrollReveal delay={0.1}>
               <SectionHeading eyebrow="Who We Are" title="A trusted name in orthopedic product supply." />
               <div className="mt-6 space-y-4 text-base leading-8 text-muted">
-                <p>OrthoCore serves the orthopedic medical community with a focused range of implants and surgical instruments. Based in Salem, Tamil Nadu, we work with orthopedic surgeons, hospitals, clinics, and procurement teams who value reliability and responsive support.</p>
+                <p>AmmayapparSurgicare serves the orthopedic medical community with a focused range of implants and surgical instruments. Based in Salem, Tamil Nadu, we work with orthopedic surgeons, hospitals, clinics, and procurement teams who value reliability and responsive support.</p>
                 <p>Our approach is simple: supply dependable orthopedic products, communicate clearly, and support our customers with the professionalism they expect from an experienced business partner.</p>
                 <p>With more than 15 years in the orthopedic medical equipment industry, we understand the importance of quality, consistency, and trust in every interaction.</p>
               </div>
@@ -92,6 +93,8 @@ export default function About() {
           </div>
         </Container>
       </section>
+
+      <TestimonialsSection />
 
       <section className="border-t border-line bg-slate-bg py-16">
         <Container>

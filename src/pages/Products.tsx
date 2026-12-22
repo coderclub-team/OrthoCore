@@ -35,7 +35,7 @@ export default function Products() {
 
   return (
     <>
-      <SEO title="Orthopedic Products" description="Browse OrthoCore's orthopedic implants and surgical instruments catalog. Enquire for product details and availability in Salem, Tamil Nadu." path="/products" />
+      <SEO title="Orthopedic Products" description="Browse AmmayapparSurgicare's orthopedic implants and surgical instruments catalog. Enquire for product details and availability in Salem, Tamil Nadu." path="/products" />
 
       <section className="bg-slate-bg border-b border-line">
         <Container className="py-14 lg:py-20">
@@ -114,7 +114,7 @@ export default function Products() {
               <a href="/contact" className="inline-flex items-center justify-center rounded-md bg-navy px-6 py-3 text-sm font-semibold text-white hover:bg-navy-dark transition-colors shrink-0">Contact Our Team</a>
             </div>
           </div>
-          <p className="mt-6 text-xs text-muted">* Sample catalog listings shown for demonstration. Product images, specifications, and availability must be confirmed with the OrthoCore team before publication.</p>
+          <p className="mt-6 text-xs text-muted">* Sample catalog listings shown for demonstration. Product images, specifications, and availability must be confirmed with the AmmayapparSurgicare team before publication.</p>
         </Container>
       </section>
     </>

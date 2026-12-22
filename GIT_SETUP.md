@@ -1,7 +1,7 @@
 # Git Setup
 
 ```bash
-echo "# OrthoCore" >> README.md
+echo "# AmmayapparSurgicare" >> README.md
 git init
 git add README.md
 git commit -m "first commit"
