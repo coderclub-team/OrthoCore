@@ -5,7 +5,7 @@ import { SEO } from '@/components/common/SEO'
 export default function NotFound() {
   return (
     <>
-      <SEO title="Page Not Found" description="The page you requested could not be found." path="/404" />
+      <SEO title="Page Not Found" description="The page you requested could not be found." path="/404" noindex />
       <Container className="py-24 sm:py-32 text-center">
         <p className="text-sm font-semibold uppercase tracking-[0.18em] text-teal">404</p>
         <h1 className="mt-4 font-heading text-4xl font-extrabold text-navy sm:text-5xl">Page not found</h1>

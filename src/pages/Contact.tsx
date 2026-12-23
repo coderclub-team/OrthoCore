@@ -4,6 +4,7 @@ import { Container } from '@/components/common/Container'
 import { SectionHeading } from '@/components/common/SectionHeading'
 import { Breadcrumbs } from '@/components/common/Breadcrumbs'
 import { SEO } from '@/components/common/SEO'
+import { BreadcrumbSchema } from '@/components/common/StructuredData'
 import { ScrollReveal } from '@/components/common/ScrollReveal'
 import { siteConfig } from '@/config/site'
 import { getPhoneLink, getWhatsAppLink, getEmailLink, getDirectionsLink, enquiryTypes } from '@/config/contact'
@@ -88,6 +89,7 @@ export default function Contact() {
   return (
     <>
       <SEO title="Contact Us" description="Contact AmmayapparSurgicare in Salem, Tamil Nadu for orthopedic implants and surgical instrument enquiries. Call, WhatsApp, or send us a message." path="/contact" />
+      <BreadcrumbSchema items={[{ name: 'Home', path: '/' }, { name: 'Contact Us', path: '/contact' }]} />
 
       <section className="bg-slate-bg border-b border-line">
         <Container className="py-14 lg:py-20">

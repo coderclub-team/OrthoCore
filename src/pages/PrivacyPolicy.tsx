@@ -1,12 +1,14 @@
 import { Container } from '@/components/common/Container'
 import { Breadcrumbs } from '@/components/common/Breadcrumbs'
 import { SEO } from '@/components/common/SEO'
+import { BreadcrumbSchema } from '@/components/common/StructuredData'
 import { siteConfig } from '@/config/site'
 
 export default function PrivacyPolicy() {
   return (
     <>
       <SEO title="Privacy Policy" description="Privacy policy for AmmayapparSurgicare website enquiries and contact information." path="/privacy-policy" />
+      <BreadcrumbSchema items={[{ name: 'Home', path: '/' }, { name: 'Privacy Policy', path: '/privacy-policy' }]} />
       <section className="bg-slate-bg border-b border-line">
         <Container className="py-14 lg:py-20">
           <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Privacy Policy' }]} className="mb-6" />

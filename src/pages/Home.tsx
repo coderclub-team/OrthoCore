@@ -6,6 +6,7 @@ import { SectionHeading } from '@/components/common/SectionHeading'
 import { ScrollReveal } from '@/components/common/ScrollReveal'
 import { ProductCard } from '@/components/products/ProductCard'
 import { SEO } from '@/components/common/SEO'
+import { WebSiteSchema } from '@/components/common/StructuredData'
 import { siteConfig } from '@/config/site'
 import { getWhatsAppLink, getDirectionsLink } from '@/config/contact'
 import { categories } from '@/data/categories'
@@ -29,6 +30,7 @@ export default function Home() {
         description="AmmayapparSurgicare supplies orthopedic implants and surgical instruments to hospitals and surgeons in Salem, Tamil Nadu. 15+ years of industry experience. Enquire today."
         path="/"
       />
+      <WebSiteSchema />
 
       {/* Hero */}
       <section className="relative overflow-hidden bg-slate-bg">

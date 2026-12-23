@@ -4,6 +4,7 @@ import { Container } from '@/components/common/Container'
 import { Button } from '@/components/common/Button'
 import { Breadcrumbs } from '@/components/common/Breadcrumbs'
 import { SEO } from '@/components/common/SEO'
+import { BreadcrumbSchema, ProductSchema } from '@/components/common/StructuredData'
 import { ScrollReveal } from '@/components/common/ScrollReveal'
 import { ProductCard } from '@/components/products/ProductCard'
 import { getProductBySlug, getRelatedProducts } from '@/data/products'
@@ -32,6 +33,8 @@ export default function ProductDetails() {
   return (
     <>
       <SEO title={product.name} description={`${product.name} — ${product.category} supplied by AmmayapparSurgicare in Salem, Tamil Nadu. Enquire for details and availability.`} path={`/products/${product.slug}`} image={product.image} type="product" />
+      <BreadcrumbSchema items={[{ name: 'Home', path: '/' }, { name: 'Products', path: '/products' }, { name: product.name, path: `/products/${product.slug}` }]} />
+      <ProductSchema name={product.name} description={product.description} image={product.image} url={`https://ammayapparsurgicare.com/products/${product.slug}`} category={product.category} />
 
       <section className="bg-slate-bg border-b border-line">
         <Container className="py-10 lg:py-14">
