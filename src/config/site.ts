@@ -11,12 +11,12 @@ export const siteConfig = {
   phone: '+919790671108',
   phoneDisplay: '+91 97906 71108',
   whatsapp: '919790671108',
-  email: 'contact@ammayapparsurgicare.com',
+  email: 'ammayapparsurgicare@gmail.com',
   address: 'AmmayapparSurgicare, Salem, Tamil Nadu, India',
   googleMapsDestination: 'AmmayapparSurgicare, Salem, Tamil Nadu, India',
   workingHours: 'To be confirmed',
   url: 'https://ammayapparsurgicare.com',
-  ogImage: 'https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?auto=format&fit=crop&w=1200&h=630&q=80',
+  ogImage: 'https://ammayapparsurgicare.com/icons/playstore.png',
 } as const
 
 export type SiteConfig = typeof siteConfig

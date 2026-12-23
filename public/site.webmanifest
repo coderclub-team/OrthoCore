@@ -1,0 +1,14 @@
+{
+  "name": "AmmayapparSurgicare",
+  "short_name": "AmmayapparSurgicare",
+  "description": "Orthopedic implants and surgical instruments supplier in Salem, Tamil Nadu, India.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#021F59",
+  "icons": [
+    { "src": "/icons/android/mipmap-xxxhdpi/ic_launcher.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/playstore.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

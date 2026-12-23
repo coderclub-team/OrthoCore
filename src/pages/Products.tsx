@@ -5,6 +5,7 @@ import { Container } from '@/components/common/Container'
 import { ScrollReveal } from '@/components/common/ScrollReveal'
 import { ProductCard } from '@/components/products/ProductCard'
 import { SEO } from '@/components/common/SEO'
+import { BreadcrumbSchema } from '@/components/common/StructuredData'
 import { Breadcrumbs } from '@/components/common/Breadcrumbs'
 import { categories } from '@/data/categories'
 import { products } from '@/data/products'
@@ -36,6 +37,7 @@ export default function Products() {
   return (
     <>
       <SEO title="Orthopedic Products" description="Browse AmmayapparSurgicare's orthopedic implants and surgical instruments catalog. Enquire for product details and availability in Salem, Tamil Nadu." path="/products" />
+      <BreadcrumbSchema items={[{ name: 'Home', path: '/' }, { name: 'Products', path: '/products' }]} />
 
       <section className="bg-slate-bg border-b border-line">
         <Container className="py-14 lg:py-20">

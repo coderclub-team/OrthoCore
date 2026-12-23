@@ -4,6 +4,7 @@ import { SectionHeading } from '@/components/common/SectionHeading'
 import { ScrollReveal } from '@/components/common/ScrollReveal'
 import { Breadcrumbs } from '@/components/common/Breadcrumbs'
 import { SEO } from '@/components/common/SEO'
+import { BreadcrumbSchema } from '@/components/common/StructuredData'
 import { Button } from '@/components/common/Button'
 
 const pillars = [
@@ -18,6 +19,7 @@ export default function Quality() {
   return (
     <>
       <SEO title="Quality & Commitment" description="AmmayapparSurgicare's commitment to product quality, reliable supply, and professional support for orthopedic healthcare professionals in Salem, Tamil Nadu." path="/quality" />
+      <BreadcrumbSchema items={[{ name: 'Home', path: '/' }, { name: 'Quality & Commitment', path: '/quality' }]} />
 
       <section className="bg-slate-bg border-b border-line">
         <Container className="py-14 lg:py-20">

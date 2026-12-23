@@ -4,6 +4,7 @@ import { SectionHeading } from '@/components/common/SectionHeading'
 import { ScrollReveal } from '@/components/common/ScrollReveal'
 import { Button } from '@/components/common/Button'
 import { SEO } from '@/components/common/SEO'
+import { BreadcrumbSchema } from '@/components/common/StructuredData'
 import { Breadcrumbs } from '@/components/common/Breadcrumbs'
 import { TestimonialsSection } from '@/components/about/TestimonialsSection'
 import { siteConfig } from '@/config/site'
@@ -20,6 +21,7 @@ export default function About() {
   return (
     <>
       <SEO title="About Us" description="Learn about AmmayapparSurgicare, an orthopedic implants and surgical instruments supplier in Salem, Tamil Nadu with over 15 years of industry experience." path="/about" />
+      <BreadcrumbSchema items={[{ name: 'Home', path: '/' }, { name: 'About Us', path: '/about' }]} />
 
       <section className="bg-slate-bg border-b border-line">
         <Container className="py-14 lg:py-20">
